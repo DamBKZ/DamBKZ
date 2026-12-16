@@ -12,6 +12,7 @@ Avant le code : 7 ans aide-soignant, puis 7 ans en support SAV.
 ### Projets
 
 - [CESIZEN](https://github.com/DamBKZ/CESIZEN) : application full stack, avec tests E2E et monitoring
+- [CESIZen Mobile](https://github.com/DamBKZ/cesizen-mobile) : version Android en Java, avec diagnostic de stress et rappels
 - [Portfolio](https://github.com/DamBKZ/Portfolio) : mon site bilingue en React/TypeScript
 
 ### Contact
